@@ -11,8 +11,7 @@ RESTFul 中的表述指的就是**资源（Resource）**的表述，资源的复
 大库  |repository|repositories
 图标  |icon      |icons
 项目  |project   |projects
-收藏夹|collection|-
-审核  |check     |-
+日志  |log       |logs
 用户  |user      |-
 
 注意：实体**车（cart）**不存在于存储层，因此不由本接口文档控制。
@@ -46,6 +45,29 @@ DELETE|删除资源    |不安全|幂等
             "name": "hi"
         }
     ]
+}
+```
+
+如果包含分页信息，则数据接口会增添 `page` 字段：
+
+```json
+{
+    "ret": true,
+    "data": [
+        {
+            "id": 1,
+            "name": "hello"
+        },
+        {
+            "id": 2,
+            "name": "hi"
+        }
+    ],
+    "page": {
+        "currentPage": 1,
+        "pageSize": 10,
+        "totalCount": 100
+    }
 }
 ```
 
