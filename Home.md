@@ -34,7 +34,7 @@ URL|方法|描述
 
 URL|方法|描述
 :--|:--|:--
-`/audit/repository/:repoId/icons`|GET|按库返回待审核图标
+`/audit/icons`|GET|按库返回待审核图标
 `/audit/repository/:repoId/icons`|POST|审核图标并将其加入大库
 
 ### 项目接口（Project）
