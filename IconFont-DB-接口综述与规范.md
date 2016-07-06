@@ -1,6 +1,6 @@
 ## 接口规范
 
-本接口规范参考 [Github API](https://developer.github.com/v3/) 制定方式，遵循 RESTful 的接口格式。REST 全称是 Representational State Transfer，中文意思是表述性状态转移。本接口为纯数据接口，提供两个 node server 之间通信所需要的数据。
+本接口规范参考 [Github API](https://developer.github.com/v3/) 制定方式，遵循 RESTful 的接口格式。REST 全称是 Representational State Transfer，中文意思是表述性状态转移。本接口为纯数据接口。
 
 ### 资源
 
