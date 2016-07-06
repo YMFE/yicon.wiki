@@ -23,11 +23,12 @@ URL|方法|描述
 
 URL|方法|描述
 :--|:--|:--
-`/icons`|GET|获取全部已入库 icon 列表（可用 q 参数模糊查询）
+`/icons`|GET|获取全部已入库 icon 列表（可用参数查询）
 `/icons`|POST|新增图标（上传图标并提交审核之后触发）
 `/icons/:iconId`|GET|获取单个图标信息
 `/icons/:iconId`|PATCH|修改单个图标信息（依据不同权限进行处理，登录用户只能修改tag，管理员可以修改name）
 `/icons/:iconId`|DELETE|删除审核失败的图标
+`/user/icons`|GET|获取用户已上传的全部图标
 
 ### 审核接口（Audit）
 
@@ -54,8 +55,8 @@ URL|方法|描述
 
 URL|方法|描述
 :--|:--|:--
-`/log/repositories/:repoId?operator=xxx&&from=xxx&&to=xxx`|GET|按大库查询日志
-`/log/projects/:projectId?operator=xxx&&from=xxx&&to=xxx`|GET|按项目查询日志
+`/log/repositories/:repoId`|GET|按大库查询日志
+`/log/projects/:projectId`|GET|按项目查询日志
 
 ### 通知接口（Notification）
 
