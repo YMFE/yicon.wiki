@@ -1,8 +1,1 @@
-* [00 IconFont DB 接口综述与规范](https://github.com/q-iconfont/iconfont_db_server/wiki/00-IconFont-DB-%E6%8E%A5%E5%8F%A3%E7%BB%BC%E8%BF%B0%E4%B8%8E%E8%A7%84%E8%8C%83)
-* [01 接口总览](https://github.com/q-iconfont/iconfont_db_server/wiki/01-%E6%8E%A5%E5%8F%A3%E6%80%BB%E8%A7%88)
-* [02 大库（Repositories）接口规范](https://github.com/q-iconfont/iconfont_db_server/wiki/02-%E5%A4%A7%E5%BA%93%EF%BC%88Repositories%EF%BC%89%E6%8E%A5%E5%8F%A3%E8%A7%84%E8%8C%83)
-* [03 用户（Users）接口规范](https://github.com/q-iconfont/iconfont_db_server/wiki/03-%E7%94%A8%E6%88%B7%EF%BC%88Users%EF%BC%89%E6%8E%A5%E5%8F%A3%E8%A7%84%E8%8C%83)
-* [04 图标（Icons）接口规范](https://github.com/q-iconfont/iconfont_db_server/wiki/04-%E5%9B%BE%E6%A0%87%EF%BC%88Icons%EF%BC%89%E6%8E%A5%E5%8F%A3%E8%A7%84%E8%8C%83)
-* [05 审核（Check）接口规范](https://github.com/q-iconfont/iconfont_db_server/wiki/05-%E5%AE%A1%E6%A0%B8%EF%BC%88Check%EF%BC%89%E6%8E%A5%E5%8F%A3%E8%A7%84%E8%8C%83)
-* [06 收藏（Collections）接口规范](https://github.com/q-iconfont/iconfont_db_server/wiki/06-%E6%94%B6%E8%97%8F%EF%BC%88Collections%EF%BC%89%E6%8E%A5%E5%8F%A3%E8%A7%84%E8%8C%83)
-* [07 项目（Project）接口规范](https://github.com/q-iconfont/iconfont_db_server/wiki/07-%E9%A1%B9%E7%9B%AE%EF%BC%88Projects%EF%BC%89%E6%8E%A5%E5%8F%A3%E8%A7%84%E8%8C%83)
+本文档介绍了本项目全部接口规范
