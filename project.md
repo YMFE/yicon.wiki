@@ -1,0 +1,196 @@
+## 项目接口
+
+### 新增图标至新项目
+
+    POST /user/projects
+
+**Parameters**
+
+名称        |类型    |描述
+:-----------|:-------|:--
+`projectName`|`string` |项目名称
+`icons`     |`array` |图标 id 组成的数组
+
+**Input Example**
+
+```json
+{
+    "projectName": "奇怪的项目",
+    "icons": [1,2,3]
+}
+```
+
+**Response**
+
+```json
+{
+    "ret": true,
+    "data": "成功添加项目图标"
+}
+```
+
+### 获取用户全部项目
+
+本接口只能获取项目基本信息（只有名称），其中字段名称叫 `organization`。
+
+    GET /user/projects
+
+**Response**
+
+```json
+{
+    "ret": true,
+    "data": {
+        "id": 2,
+        "name": "shaonan.zhang",
+        "actor": 1,
+        "organization": [
+            {
+                "id": 1,
+                "name": "奇怪的项目",
+                "owner": 1
+            },
+            {
+                "id": 4,
+                "name": "呵呵呵呵呵",
+                "owner": 2
+            }
+        ]
+    }
+}
+```
+
+### 获取单个项目信息（按版本查看）
+
+获取单个项目的全部信息，包含其 `owner`，`members`，`icons`。
+
+    GET /user/projects/:projectId(/version/:version)
+
+当不提供版本时默认查 0.0.0 版本
+
+**Response**
+
+```json
+{
+    "ret": true,
+    "data": {
+        "id": 1,
+        "name": "奇怪的项目",
+        "info": "项目描述",
+        "version": "0.0.1",
+        "icons": [],
+        "members": [
+            {
+                "id": 1,
+                "name": "minghao.yu",
+                "actor": 2
+            },
+            {
+                "id": 2,
+                "name": "shaonan.zhang",
+                "actor": 1
+            },
+            {
+                "id": 3,
+                "name": "missy.liu",
+                "actor": 2
+            }
+        ],
+        "owner": {
+            "id": 1,
+            "name": "minghao.yu",
+            "actor": 2
+        }
+    }
+}
+```
+
+### 为项目添加图标
+
+    POST /user/projects/:projectId/icons
+
+**Parameters**
+
+名称        |类型    |描述
+:-----------|:-------|:--
+`icons`     |`array` |图标 id 组成的数组
+
+**Input Example**
+
+```json
+{
+    "icons": [4]
+}
+```
+
+**Response**
+
+```json
+{
+  "ret": true,
+  "data": "成功添加项目图标"
+}
+```
+
+### 删除项目图标
+
+    DELETE /user/projects/:projectId/icons
+
+**Parameters**
+
+名称        |类型    |描述
+:-----------|:-------|:--
+`icons`     |`array` |图标 id 组成的数组
+
+**Input Example**
+
+```json
+{
+    "icons": [4]
+}
+```
+
+**Response**
+
+```json
+{
+  "ret": true,
+  "data": "成功删除项目图标"
+}
+```
+
+### 更新项目图标至最新版
+
+    POST /user/projects/:projectId/update
+
+**Response**
+
+```json
+{
+  "ret": true,
+  "data": "成功更新项目图标"
+}
+```
+
+### 更新单个项目信息
+
+    PATCH /user/projects/:projectId
+
+**Input Example**
+
+```json
+{
+    "members": [4,8,9],
+    "info": "项目描述",
+    "name": "项目名称",
+    "owner": 2
+}
+
+**Response**
+
+```json
+{
+    "ret": true,
+    "data": "成功更新项目"
+}
+```
