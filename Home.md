@@ -24,10 +24,10 @@ URL|方法|描述
 URL|方法|描述
 :--|:--|:--
 `/icons`|GET|获取全部已入库 icon 列表（可用参数查询）
-`/icons`|POST|新增图标（上传图标并提交审核之后触发）
+`/user/icons`|POST|新增图标（上传图标并提交审核之后触发）
 `/icons/:iconId`|GET|获取单个图标信息
-`/icons/:iconId`|PATCH|修改单个图标信息（依据不同权限进行处理，登录用户只能修改tag，管理员可以修改name）
-`/icons/:iconId`|DELETE|删除审核失败的图标
+`/user/icons/:iconId`|PATCH|修改单个图标信息（依据不同权限进行处理，登录用户只能修改tag，管理员可以修改name）
+`/user/icons/:iconId`|DELETE|删除审核失败的图标
 `/user/icons`|GET|获取用户已上传的全部图标
 
 ### 审核接口（Audit）
