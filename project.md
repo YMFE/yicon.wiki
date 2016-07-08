@@ -62,11 +62,56 @@
 
 ### 获取单个项目信息（按版本查看）
 
-获取单个项目的全部信息，包含其 `owner`，`members`，`icons`。
+获取单个项目的全部信息，包含其 `owner`，`members`，`icons`。**只有项目的成员才能获取自己的项目信息**。
 
     GET /user/projects/:projectId(/version/:version)
 
 当不提供版本时默认查 0.0.0 版本
+
+**Response**
+
+```json
+{
+    "ret": true,
+    "data": {
+        "id": 1,
+        "name": "奇怪的项目",
+        "info": "项目描述",
+        "version": "0.0.1",
+        "icons": [],
+        "members": [
+            {
+                "id": 1,
+                "name": "minghao.yu",
+                "actor": 2
+            },
+            {
+                "id": 2,
+                "name": "shaonan.zhang",
+                "actor": 1
+            },
+            {
+                "id": 3,
+                "name": "missy.liu",
+                "actor": 2
+            }
+        ],
+        "owner": {
+            "id": 1,
+            "name": "minghao.yu",
+            "actor": 2
+        }
+    }
+}
+```
+
+### 获取公开项目信息（按版本查看）
+
+获取单个项目的全部信息，包含其 `owner`，`members`，`icons`。
+
+    GET /projects/:projectId(/version/:version)
+
+当不提供版本时默认查项目最高版本
 
 **Response**
 
