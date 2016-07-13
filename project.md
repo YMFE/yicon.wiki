@@ -244,7 +244,6 @@
 
 ```json
 {
-    "members": [4,8,9],
     "info": "项目描述",
     "name": "项目名称",
     "publicProject": true,
@@ -258,5 +257,28 @@
 {
     "ret": true,
     "data": "成功更新项目"
+}
+```
+
+### 更新项目成员
+
+这里要注意：owner 有权限删人，普通 member 只有权限加人。传过来的数组是最后项目成员数组，要判断是数组是否有效。要记录下被删除的同学，以便进行通知。
+
+    PATCH /user/projects/:projectId/members
+
+**Input Example**
+
+```json
+{
+    members: [1,2,3,4]
+}
+```
+
+**Response**
+
+```json
+{
+    "ret": true,
+    "data": "成功更新项目成员"
 }
 ```
