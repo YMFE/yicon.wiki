@@ -247,7 +247,7 @@
     "members": [4,8,9],
     "info": "项目描述",
     "name": "项目名称",
-    "public": true,
+    "publicProject": true,
     "owner": 2
 }
 ```
