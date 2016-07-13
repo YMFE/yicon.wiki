@@ -206,7 +206,7 @@
 
 ### 更新项目图标至最新版
 
-    POST /user/projects/:projectId/update
+    POST /user/projects/:projectId/icons/update
 
 **Response**
 
@@ -214,6 +214,25 @@
 {
   "ret": true,
   "data": "成功更新项目图标"
+}
+```
+
+### 项目打版本
+
+    POST /user/projects/:projectId/update
+
+**Parameters**
+
+名称        |类型    |描述
+:-----------|:-------|:--
+`type`     |`string` |'major|minor|revision'，表示这次升级的类型
+
+**Response**
+
+```json
+{
+  "ret": true,
+  "data": "成功生成项目版本"
 }
 ```
 
