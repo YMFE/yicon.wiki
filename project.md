@@ -225,7 +225,7 @@
 
 名称        |类型    |描述
 :-----------|:-------|:--
-`type`     |`string` |'major|minor|revision'，表示这次升级的类型
+`type`     |`string` |'major/minor/revision'，表示这次升级的类型
 
 **Response**
 
