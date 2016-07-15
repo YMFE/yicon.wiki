@@ -9,14 +9,14 @@
 名称        |类型    |描述
 :-----------|:-------|:--
 `projectName`|`string` |项目名称
-`icons`     |`array` |图标 id 组成的数组
+`icons`     |`array` |图标数组
 
 **Input Example**
 
 ```json
 {
     "projectName": "奇怪的项目",
-    "icons": [1,2,3]
+    "icons": [{"id": 1, "name": "火车"}, {"id": 2, "name": "飞机"}]
 }
 ```
 
@@ -158,13 +158,13 @@
 
 名称        |类型    |描述
 :-----------|:-------|:--
-`icons`     |`array` |图标 id 组成的数组
+`icons`     |`array` |图标数组
 
 **Input Example**
 
 ```json
 {
-    "icons": [4]
+    "icons": [{"id": 1, "name": "火车"}, {"id": 2, "name": "飞机"}]
 }
 ```
 
@@ -185,13 +185,13 @@
 
 名称        |类型    |描述
 :-----------|:-------|:--
-`icons`     |`array` |图标 id 组成的数组
+`icons`     |`array` |图标数组
 
 **Input Example**
 
 ```json
 {
-    "icons": [4]
+    "icons": [{"id": 1, "name": "火车"}, {"id": 2, "name": "飞机"}]
 }
 ```
 
@@ -225,7 +225,16 @@
 
 名称        |类型    |描述
 :-----------|:-------|:--
-`type`     |`string` |'major/minor/revision'，表示这次升级的类型
+`versionType`     |`string` |'major/minor/revision'，表示这次升级的类型
+
+
+**Input Example**
+
+```json
+{
+    "versionType": "revision"
+}
+```
 
 **Response**
 
@@ -270,7 +279,7 @@
 
 ```json
 {
-    "members": [1,2,3,4]
+    "members": [{"id": 1, "name": "minghao.yu"}, {"id": 2, "name": "xiaohua.zhang"}]
 }
 ```
 
