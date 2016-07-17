@@ -76,6 +76,7 @@
     "repoId": 3,
     "icons": [
         {
+            "id": 12,
             "name": "呵呵",
             "tags": "酒杯,酒杯,呵呵",
             "style": "-o",
