@@ -4,16 +4,37 @@
 
 ### 获取全部通知
 
-获取用户全部通知列表。
+获取用户全部通知列表，并将当前页中未读的通知设置为已读。
 
-    GET /user/notifications
+    GET /user/notifications/type/:type
 
 **Response**
 
 ```json
 {
   "res": true,
-  "data": []
+  "data": [
+    {
+      "id": 1607,
+      "type": "PROJECT_VERSION",
+      "scope": "repo",
+      "loggerId": 23,
+      "operation": "项目版本从 {'versionFrom':'0.0.2'} 升级到 {'versionTo':'0.0.3'}",
+      "createdAt": "2016-07-14T12:16:00.000Z",
+      "updatedAt": "2016-07-14T12:16:00.000Z",
+      "operator": 22,
+      "userLog": {
+        "unread": true,
+        "userId": 22,
+        "logId": 1607
+      }
+    }
+  ],
+  "page": {
+    "currentPage": 1,
+    "pageSize": 10,
+    "totalCount": 11
+  }
 }
 ```
 
@@ -29,20 +50,5 @@
 {
   "res": true,
   "data": []
-}
-```
-
-### 批量设置通知为已读
-
-批量标记通知为已读。
-
-    GET /user/notifications/mark
-
-**Response**
-
-```json
-{
-  "res": true,
-  "data": "标记已读成功"
 }
 ```
