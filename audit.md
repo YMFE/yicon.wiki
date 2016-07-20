@@ -27,7 +27,7 @@
 
 本接口也是集合性接口，提供的操作有：标记审核失败的图标，将审核成功的图标传入大库并生成 `name` `tags` `font_class` 和 `code`。审核入库成功后回返回全部大库已通过审核的图标。
 
-    POST /owner/repository/:repoId/icons
+    POST /owner/icons
 
 **Parameters**
 
