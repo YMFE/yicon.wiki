@@ -187,3 +187,18 @@
     ]
 }
 ```
+
+### 下载图标
+
+这里参数完全以 json 数据的方式提供，其中项目版本应该提供 version，大库默认都是 0.0.0。如果 json 数据里提供了图标的 id 数组 icons，那么直接根据这个 icons 来下载。
+
+    POST /download
+
+**Parameters**
+
+名称        |类型    |描述
+:-----------|:-------|:--
+`type`     |`string`|`repo/project`
+`id`     |`number`|大库/项目 id
+`version`|`string`|版本号
+`icons`|`array`|如小车下载或单个下载，可以直接传入 icons 数组
