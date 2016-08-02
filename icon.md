@@ -192,7 +192,7 @@
 
 这里参数完全以 json 数据的方式提供，其中项目版本应该提供 version，大库默认都是 0.0.0。如果 json 数据里提供了图标的 id 数组 icons，那么直接根据这个 icons 来下载。
 
-    POST /download
+    POST /download/font
 
 **Parameters**
 
@@ -202,3 +202,18 @@
 `id`     |`number`|大库/项目 id
 `version`|`string`|版本号
 `icons`|`array`|如小车下载或单个下载，可以直接传入 icons 数组
+
+**Response**
+
+```json
+{
+  "res": true,
+  "data": "repo-6-0.0.0.zip"
+}
+```
+
+然后使用返回的文件名称新开页面请求：
+
+    /download/:filename
+
+如，直接新开页面：/download/repo-6-0.0.0.zip，就可以下载刚才打包好的字体
