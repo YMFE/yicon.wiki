@@ -42,14 +42,14 @@
     "icons": [
         {
             "id": 7,
-            "style": "-o",
+            "fontClass": "-o",
             "name": "酒杯",
             "tags": "酒杯,酒杯,呵呵",
             "passed": true
         },
         {
             "id": 8,
-            "style": "-o",
+            "fontClass": "-o",
             "name": "嘿嘿",
             "tags": "酒杯,酒杯,呵呵",
             "passed": false
